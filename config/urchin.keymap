@@ -259,7 +259,7 @@
 			&kp ESC          &kp C_PREV       &kp C_PP             &kp C_NEXT         &kp DEL		&kp PG_UP    &kp HOME &kp UP          &kp END   &kp CAPS
 			&sk_nl LALT LALT &sk_nh LGUI LGUI &sk_lh LSHIFT LSHIFT &sk_lh LCTRL LCTRL &kp BSPC		&kp PG_DN    &kp LEFT &kp DOWN        &kp RIGHT &kp DEL
 			&kp LC(DE_Z)     &kp LC(DE_Y)	  &ht LC(X) LC(C)      &kp TAB            &kp LC(V)     &kp LC(BSPC) &kp BSPC &kp PAUSE_BREAK &kp PSCRN	&kp LC(DEL)
-											                       &trans 	          &none		    &kp ENTER    &mo FNC
+											                       &trans 	          &kp F24		&kp ENTER    &mo FNC
 			>;
 		};
 
